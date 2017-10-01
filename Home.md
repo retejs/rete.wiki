@@ -3,6 +3,7 @@
 ## Installing
 
 The following files are required to run editor:
+
 - _node-editor.js (or node-editor.min.js)_
 - _node-editor.css_
 - _menu.html_
@@ -15,7 +16,7 @@ You can take lastest build at [d3ne.surge.sh](D3NE.Surge.sh) or latest version i
 <link href="https://d3ne.surge.sh/node-editor.css" rel="stylesheet" type="text/css"></link>
 ```
 
-### Usage
+## Usage
 
 Create needed sockets
 ```js
