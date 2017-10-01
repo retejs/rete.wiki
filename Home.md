@@ -1,6 +1,6 @@
 **D3 Node Editor** (**D3NE**) is a multipurpose library for visual programming. **D3NE** allows you to create node-based editor directly in the browser. You can define nodes and workers that allow users to create instructions for processing data in your editor without a single line of code.
 
-### Installing
+## Installing
 
 The following files are required to run editor:
 - _node-editor.js (or node-editor.min.js)_
@@ -79,9 +79,9 @@ nodeEditor.eventListener.on('change', async function(){
 });
 ```
 
-### Demo
+## Demo
 - [Simple math](https://codepen.io/Ni55aN/pen/jBEKBQ)
 
-### Dependencies
+## Dependencies
 - [Angular light](https://github.com/lega911/angular-light)
 - [D3.js](https://github.com/d3/d3)
