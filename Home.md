@@ -16,9 +16,11 @@ You can take lastest build at [d3ne.surge.sh](D3NE.Surge.sh) or latest version i
 <link href="https://d3ne.surge.sh/node-editor.css"></link>
 ```
 
-## [Getting started](https://github.com/Ni55aN/D3-Node-Editor/wiki/Getting-Started)
+## Getting started
+- [Hello, math](https://github.com/Ni55aN/D3-Node-Editor/wiki/Getting-Started)
 
-## [Demo](https://codepen.io/Ni55aN/pen/jBEKBQ)
+## Demo
+- [Hello, math](https://codepen.io/Ni55aN/pen/jBEKBQ)
 
 ## Dependencies
 - [Angular light](https://github.com/lega911/angular-light)
