@@ -13,7 +13,7 @@ You can take lastest build at [d3ne.surge.sh](D3NE.Surge.sh) or latest version i
 
 ```html
 <script src="https://d3ne.surge.sh/node-editor.min.js"></script>
-<link href="https://d3ne.surge.sh/node-editor.css" rel="stylesheet" type="text/css"></link>
+<link href="https://d3ne.surge.sh/node-editor.css"></link>
 ```
 
 ## [Getting started](https://github.com/Ni55aN/D3-Node-Editor/wiki/Getting-Started)
