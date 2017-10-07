@@ -4,14 +4,18 @@ All nodes can contain title, inputs, outputs and controls.
 
 **Title** must identify a node and point to the target of node.
 
-**Inputs** and **outputs** should be located on the left and right of the node, respectively. They are represented by a [Socket](https://github.com/Ni55aN/D3-Node-Editor/wiki/Sockets) and can have titles. 
+**Inputs** and **outputs** should be located on the left and right of the node, respectively. They are represented by a [Socket](https://github.com/Ni55aN/D3-Node-Editor/wiki/Sockets) and can have titles. All outputs can have an unlimited number of connections. By default inputs can only have one connection. You can change this passing the third parameter as `true`:
+```js
+var multiInput = new D3NE.Input('Number',numSocket,true); 
+```
 
+https://github.com/Ni55aN/D3-Node-Editor/blob/master/src/input.js#L7
 **[Controls](https://github.com/Ni55aN/D3-Node-Editor/wiki/Controls)** can be located either directly at the node itself, or refers to a specific input. In fact, the location in the first case is defined in the [asset template](https://github.com/Ni55aN/D3-Node-Editor/wiki/Assets). In the second case, the control is displayed when there is no connection at the input. This is necessary to ensure that the control is responsible for providing input data when they are not transferred from another node.
 
 Let's create node:
 ```js 
 var in1 = new D3NE.Input('Number',numSocket); 
-var in2 = new D3NE.Input('Number',numSocket); 
+var in2 = new D3NE.Input('Number',numSocket, true); //can have multiple connections
 var out = new D3NE.Output('Number',numSocket);
 var numControl = new D3NE.Control('<input type="number">',(element, control)=>{
    control.setValue = (val) => {
