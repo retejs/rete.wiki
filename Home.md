@@ -21,7 +21,7 @@ _menu.html_ and _view.html_ will be loaded after creation ContextMenu and NodeEd
 ## Getting started
 
 
-Create needed sockets
+Create needed [Sockets](https://github.com/Ni55aN/D3-Node-Editor/wiki/Sockets)
 ```js
 var numSocket = new D3NE.Socket('number', 'Number value', 'hint');
 ```
@@ -31,7 +31,7 @@ Define them styles
     background: #96b38a
 }
 ```
-Create some node builders
+Create some [node builders](https://github.com/Ni55aN/D3-Node-Editor/wiki/Nodes)
 ```js
 var builder = {
     number: function() {
@@ -50,7 +50,7 @@ var builder = {
     }
 };
 ```
-And create NodeEditor
+Initialize [context menu](https://github.com/Ni55aN/D3-Node-Editor/wiki/Context-menu) and [node editor](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor)
 ```js
 
 var menu = new D3NE.ContextMenu('./menu.html',
@@ -66,7 +66,7 @@ var menu = new D3NE.ContextMenu('./menu.html',
 
  var nodeEditor = new D3NE.NodeEditor('demo@0.1.0', container, './view.html', builder, menu);
 ```
-Use the Engine to start processing the data (also [avaliable](https://github.com/Ni55aN/D3-Node-Engine) cross-platform Engine)
+Use the [Engine](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine) to start processing the data (also [avaliable](https://github.com/Ni55aN/D3-Node-Engine) cross-platform Engine)
 ```js
  var engine = new D3NE.Engine('demo@0.1.0', {
     number: function(node, inputs, outputs){
