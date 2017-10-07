@@ -9,7 +9,7 @@ The following files are required to run editor:
 - _menu.html_
 - _view.html_
 
-You can take lastest build at [https://d3ne.surge.sh](D3NE.Surge.sh) or latest version in [Releases](https://github.com/Ni55aN/D3-Node-Editor/releases). Add it and dependencies to your application.
+You can take lastest build at [D3NE.Surge.sh](https://d3ne.surge.sh) or latest version in [Releases](https://github.com/Ni55aN/D3-Node-Editor/releases). Add it and dependencies to your application.
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/alight@0.14.0/alight.min.js"></script>
