@@ -20,6 +20,7 @@ _menu.html_ and _view.html_ will be loaded after creation ContextMenu and NodeEd
 
 ## Getting started
 
+![Editor components](https://i.imgur.com/QwPTKUI.png)
 
 Create needed [Sockets](https://github.com/Ni55aN/D3-Node-Editor/wiki/Sockets)
 ```js
