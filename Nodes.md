@@ -9,7 +9,6 @@ All nodes can contain title, inputs, outputs and controls.
 var multiInput = new D3NE.Input('Number',numSocket,true); 
 ```
 
-https://github.com/Ni55aN/D3-Node-Editor/blob/master/src/input.js#L7
 **[Controls](https://github.com/Ni55aN/D3-Node-Editor/wiki/Controls)** can be located either directly at the node itself, or refers to a specific input. In fact, the location in the first case is defined in the [asset template](https://github.com/Ni55aN/D3-Node-Editor/wiki/Assets). In the second case, the control is displayed when there is no connection at the input. This is necessary to ensure that the control is responsible for providing input data when they are not transferred from another node.
 
 Let's create node:
