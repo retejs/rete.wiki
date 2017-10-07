@@ -21,9 +21,6 @@ You can take lastest build at [D3NE.Surge.sh](https://d3ne.surge.sh) or latest v
 ## Getting started
 - [Hello, math](https://github.com/Ni55aN/D3-Node-Editor/wiki/Getting-Started)
 
-## Demo
-- [Hello, math](https://codepen.io/Ni55aN/pen/jBEKBQ)
-
 ## Dependencies
 - [Angular light](https://github.com/lega911/angular-light)
 - [D3.js](https://github.com/d3/d3)
