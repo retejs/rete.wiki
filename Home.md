@@ -1,5 +1,3 @@
-**D3 Node Editor** (**D3NE**) is a multipurpose library for visual programming. **D3NE** allows you to create node-based editor directly in the browser. You can define nodes and workers that allow users to create instructions for processing data in your editor without a single line of code.
-
 ## Installing
 
 The following files are required to run editor:
@@ -17,6 +15,8 @@ You can take lastest build at [D3NE.Surge.sh](https://d3ne.surge.sh) or latest v
 <script src="https://d3ne.surge.sh/node-editor.min.js"></script>
 <link href="https://d3ne.surge.sh/node-editor.css"></link>
 ```
+
+_menu.html_ and _view.html_ will be loaded after creation ContextMenu and NodeEditor instances in accordance with the paths indicated.
 
 ## Getting started
 - [Hello, math](https://github.com/Ni55aN/D3-Node-Editor/wiki/Getting-Started)
