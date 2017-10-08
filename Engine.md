@@ -1,1 +1,49 @@
--
+This component allows you to process data in nodes and transfer them from an output to input. The engine is independent of other components of the editor. All it needs is an [identifier](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#identifier), [workers](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine/#node-workers) and [JSON data](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#exportimport-data).
+
+```js
+var engine = new D3NE.Engine('demo@0.1.0', workers);
+
+engine.process(data); 
+```
+
+It can work independently and without knowing anything about NodeEditor.
+Identifier 
+
+## Node workers
+
+Workers is a functions with some key. They receive the parameters `node`, `inputs`, `outputs`, with which you decide what to do with the data in accordance with the key node identifier. Node data, inputs and outputs are corresponds to what you determined in the [builders](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#node-builders)
+
+```js
+var workers = {
+        number: function(node, inputs, outputs){
+           outputs[0] = node.data.num;
+        },
+        add: async function(node, inputs, outputs){
+            outputs[0] = inputs[0][0] + inputs[1][0];
+            await asyncTask();
+        }
+    }
+```
+
+As you noticed, you can use asynchronous functions (or promises for previous versions of ES). This is necessary in order to perform complex calculations without blocking the main thread (for example, in WebWorker).
+
+Consider the situation when during the work in the editor you need to immediately receive the results of the changes (this is easy to do with [`change` event](https://github.com/Ni55aN/D3-Node-Editor/wiki/Events))
+
+```js
+editor.eventListener.on('change', () => {
+    engine.process(editor.toJSON()); // imagine that it could take one second of time
+});
+```
+The user will be annoyed that the editor will hang. In fact, the process method is also asynchronous, so you can call it many times without waiting for the previous one to complete. To avoid this, use the abort method, which waits until the previous processing is canceled.
+
+```js
+editor.eventListener.on('change', async function(){
+    await engine.abort();
+    await engine.process(editor.toJSON());   
+});
+```
+Now this gives a guarantee that at one time only one processing will be performed, and the previous one will be canceled when the data is changed
+
+## Cross-platform
+[D3-Node-Engine for C++](https://github.com/Ni55aN/D3-Node-Engine)
+
