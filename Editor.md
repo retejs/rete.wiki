@@ -23,7 +23,7 @@ The `menu` is a [ContextMenu instance](https://github.com/Ni55aN/D3-Node-Editor/
 
 ## Identifier
 
-Identifier consists of the name and version. If the name is clear, then the version is needed to control the import of data into your editor, since the data to previous versions can be incompatible with the current version of your editor (where the main role is played by the Node builders, see below)
+Identifier consists of the name and version. If the name is clear, then the version is needed to control the import of data into your editor, since the data to previous versions can be incompatible with the current version of your editor (where the main role is played by the Node builders, see below). The same rule exists for the [Engine](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine), which allows to prevent incompatibility of data with implementations in [node workers](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine#node-workers)
 
 ## Node builders
 
