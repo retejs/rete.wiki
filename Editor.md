@@ -3,7 +3,7 @@
 NodeEditor presents an area with nodes and connections beetween their sockets:
 - Available interaction with the working area (moving, zoom) and managing nodes/groups (move, add, delete)
 - Each node can have inputs and outputs through which connections to other nodes are created
-- Nodes can be placed in groups
+- Nodes can be placed in [groups](https://github.com/Ni55aN/D3-Node-Editor/wiki/Groups)
 - you can handle editor [events](https://github.com/Ni55aN/D3-Node-Editor/wiki/Events)
 - All editor data can be [exported and imported](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#exportimport-data) from JSON format
 
