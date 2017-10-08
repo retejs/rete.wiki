@@ -32,7 +32,7 @@ Define them styles
     background: #96b38a
 }
 ```
-Create some [node builders](https://github.com/Ni55aN/D3-Node-Editor/wiki/Nodes)
+Create some [node builders](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#node-builders)
 ```js
 var builder = {
     number: function() {
