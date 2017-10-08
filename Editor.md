@@ -1,6 +1,11 @@
 ![components](https://camo.githubusercontent.com/8491f689a4a14e3c4bc3956ec9b41f22afac6780/68747470733a2f2f692e696d6775722e636f6d2f517750544b55492e706e67)
 
-NodeEditor presents an area with nodes and connections beetween their sockets. Available interaction with the working area (moving, zoom) and managing nodes/groups (move, add, delete). Each node can have inputs and outputs through which connections to other nodes are created. Nodes can be placed in groups. All editor data can be [exported and imported](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#exportimport-data) from JSON format.
+NodeEditor presents an area with nodes and connections beetween their sockets:
+- Available interaction with the working area (moving, zoom) and managing nodes/groups (move, add, delete)
+- Each node can have inputs and outputs through which connections to other nodes are created
+- Nodes can be placed in groups
+- you can handle editor [events](https://github.com/Ni55aN/D3-Node-Editor/wiki/Events)
+- All editor data can be [exported and imported](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#exportimport-data) from JSON format
 
 Create the instance of NodeEditor:
 ```js
