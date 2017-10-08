@@ -11,7 +11,7 @@ Create the instance of NodeEditor:
 ```js
 var nodeEditor = new D3NE.NodeEditor('demo@0.1.0', container, './view.html', builder, menu);
 ```
-The `demo@0.1.0` parameter is the identifier of your app/editor which consists of the name and version. If the name is clear, then the version is needed to control the import of data into your editor, since the data to previous versions can be incompatible with the current version of your editor (where the main role is played by the Node builders, see below)
+The `demo@0.1.0` parameter is the [identifier](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#identifier) of your app/editor
 
 The `container` is a simple HTMLelement (div, usually)
 
@@ -20,6 +20,10 @@ The `./view.html` parameter is a path to view.html template. It is can be path t
 [The `builder`](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#node-builders) is an object that contains a key (node ​​identifier) ​​and a function (it must return an [Node instance](https://github.com/Ni55aN/D3-Node-Editor/wiki/Nodes))
 
 The `menu` is a [ContextMenu instance](https://github.com/Ni55aN/D3-Node-Editor/wiki/Context-menu)
+
+## Identifier
+
+Identifier consists of the name and version. If the name is clear, then the version is needed to control the import of data into your editor, since the data to previous versions can be incompatible with the current version of your editor (where the main role is played by the Node builders, see below)
 
 ## Node builders
 
