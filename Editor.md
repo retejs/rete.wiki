@@ -23,7 +23,7 @@ The `menu` is a [ContextMenu instance](https://github.com/Ni55aN/D3-Node-Editor/
 
 ## Node builders
 
-These functions must return an Node instance and are necessary for the editor [to restore](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#exportimport-data) all nodes from the JSON data, since the JSON data should store only static information and not the logic of the nodes.
+These functions must return an [Node instance](https://github.com/Ni55aN/D3-Node-Editor/wiki/Nodes) and are necessary for the editor [to restore](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#exportimport-data) all nodes from the JSON data, since the JSON data should store only static information and not the logic of the nodes.
 
 ```js
 
