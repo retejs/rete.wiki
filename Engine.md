@@ -7,7 +7,6 @@ engine.process(data);
 ```
 
 It can work independently and without knowing anything about NodeEditor.
-Identifier 
 
 ## Node workers
 
