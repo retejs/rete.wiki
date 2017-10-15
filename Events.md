@@ -12,16 +12,19 @@ The editor can trigger the following events:
 1. change
 
 ```js
-editor.eventListener.on('change', () => { // trigger after each of the first six events
-
+editor.eventListener.on('change', () => { 
+      // trigger after each of the first six events
 });
 ```
 
 First eight events can be prevented with `return false` statement. For example. you can prevent the addition of a node that already exists:
 
 ```js
-editor.eventListener.on('nodecreate', (node) => { // trigger after each of the first six events
-  var haveSomeNode = editor.nodes.some(item => item.name === node.name); /// check if there is already a node with that name
+editor.eventListener.on('nodecreate', (node) => { 
+   // trigger after each of the first six events
+
+   /// check if there is already a node with that name
+  var haveSomeNode = editor.nodes.some(item => item.name === node.name); 
   return !haveSomeNode; // prevent the addition of a new node
 });
 ```
