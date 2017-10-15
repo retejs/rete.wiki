@@ -1,7 +1,8 @@
 The components are designed to increase the ease of development by combining a closely related template and methods.
-The component contains a template (already exists by default) and functions: [builder](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#node-builders) and [worker](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine#node-workers). 
 
-The builder and the worker are executed independently of each other (the first one works once when creating the node, the second one at each [processing](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine#processing)), but in fact they are closely related with each other (the worker often refers to the node data that are created in the builder). Therefore, it makes more sense to consider separately the nodes and together the creation, presentation and processing of the node (before version `0.5.0`, the builders and the workers were separated).
+The Component contains a template, [builder](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#node-builders) and [worker](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine#node-workers). 
+
+The builder and the worker are executed independently of each other (the first one works once when creating the node, the second one at each [processing](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine#processing)), but in fact they are closely related with each other. Therefore, it makes more sense to consider separately the nodes and together the creation, presentation and processing of the node (before version `0.5.0`, the builders and the workers were separated). The components can be put on separate files, then they will be convenient to edit using the modular architecture and collect it all by the module builders.
 
 ```js
 var myComponent = new D3NE.Component('my comp', {
