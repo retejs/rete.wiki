@@ -30,6 +30,8 @@ var components = [
 
 As you noticed, you can use asynchronous functions (or promises for previous versions of ES). This is necessary in order to perform complex calculations without blocking the main thread (for example, in WebWorker).
 
+## Processing
+
 Consider the situation when during the work in the editor you need to immediately receive the results of the changes (this is easy to do with [`change` event](https://github.com/Ni55aN/D3-Node-Editor/wiki/Events))
 
 ```js
