@@ -5,8 +5,8 @@ NodeEditor presents an area with nodes and connections beetween their sockets:
 - Each node can have inputs and outputs through which connections to other nodes are created
 - Nodes can be placed in [groups](https://github.com/Ni55aN/D3-Node-Editor/wiki/Groups)
 - Handle editor [events](https://github.com/Ni55aN/D3-Node-Editor/wiki/Events)
-- Multiple node selection can be performed
-- The ability to undo / redo the performed actions
+- Multiple node selection can be performed (with a pressed `Ctrl` key for selecting and `Shift` for moving)
+- The ability to undo / redo the performed actions (`Ctrl+Z` for undo, `Ctrl+Shif+Z` for redo)
 - All editor data can be [exported and imported](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#exportimport-data) from JSON format
 
 Create the instance of NodeEditor:
