@@ -10,7 +10,6 @@ The editor can trigger the following events:
 1. nodeselect
 1. groupselect
 1. change
-1. load
 
 ```js
 editor.eventListener.on('change', () => { // trigger after each of the first six events
@@ -18,7 +17,7 @@ editor.eventListener.on('change', () => { // trigger after each of the first six
 });
 ```
 
-First eight events can be prevented with `return false` statement. For example. you can prevent the addition of a node that already exists (for example, under the name "Entry point", which can be only one):
+First eight events can be prevented with `return false` statement. For example. you can prevent the addition of a node that already exists:
 
 ```js
 editor.eventListener.on('nodecreate', (node) => { // trigger after each of the first six events
