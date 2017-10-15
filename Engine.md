@@ -1,7 +1,7 @@
-This component allows you to process data in nodes and transfer them from an output to input. The engine is independent of other components of the editor. All it needs is an [identifier](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#identifier), [workers](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine/#node-workers) and [JSON data](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#exportimport-data).
+This component allows you to process data in nodes and transfer them from an output to input. The engine is independent of other components of the editor. All it needs is an [identifier](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#identifier), [workers](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine/#node-workers) from components and [JSON data](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#exportimport-data).
 
 ```js
-var engine = new D3NE.Engine('demo@0.1.0', workers);
+var engine = new D3NE.Engine('demo@0.1.0', components);
 
 engine.process(data); 
 ```
@@ -10,18 +10,22 @@ It can work independently and without knowing anything about NodeEditor.
 
 ## Node workers
 
-Workers is a functions with some key. They receive the parameters `node`, `inputs`, `outputs`, with which you decide what to do with the data in accordance with the key node identifier. Node data, inputs and outputs are corresponds to what you determined in the [builders](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#node-builders)
+Workers is a functions with some key. They receive the parameters `node`, `inputs`, `outputs`, with which you decide what to do with the data in accordance with the key node identifier. Node data, inputs and outputs are corresponds to what you determined in the [builders](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#node-builders). Each such function must be in the corresponding component:
 
 ```js
-var workers = {
-        number: function(node, inputs, outputs){
+var components = [
+    new D3NE.Component('number',{
+        worker: function(node, inputs, outputs){
            outputs[0] = node.data.num;
-        },
-        add: async function(node, inputs, outputs){
+        }
+    }),
+    new D3NE.Component('add',{
+        worker: async function(node, inputs, outputs){
             outputs[0] = inputs[0][0] + inputs[1][0];
             await asyncTask();
         }
-    }
+    })
+];
 ```
 
 As you noticed, you can use asynchronous functions (or promises for previous versions of ES). This is necessary in order to perform complex calculations without blocking the main thread (for example, in WebWorker).
