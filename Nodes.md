@@ -31,3 +31,11 @@ numNode.addOutput(out);
 ```
 
 That node has two inputs, one output and control, which has a method ```setValue``` for changing the value in ```<input>``` (this is necessary when updating data from outside, for example from [worker method](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine#Workers))
+
+```js
+worker: function(node, inputs, outputs) {
+    var sum = inputs[0][0] + inputs[1][0];
+    editor.nodes.find(n => n.id == node.id).controls[0].setValue(sum);
+    outputs[0] = sum;
+}
+```
