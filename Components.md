@@ -43,3 +43,18 @@ import numberComponent from './nodes/number';
 var components = [numberComponent];
 ```
 
+To find the required builders and use them in the context menu, you can use some wrapper over an array of your components
+
+```js
+var components = {
+    list : [...],
+    getBuilder(name) {
+        var comp = this
+            .list
+            .find(item => item.name === name);
+
+        if (!comp) 
+            throw new Error(`Component '${name}' not found`);
+        return comp.builder;
+    }
+```
