@@ -26,8 +26,7 @@ Define them styles
 
 Create some [components](https://github.com/Ni55aN/D3-Node-Editor/wiki/Components)
 ```js
-var components = [
-  new D3NE.Component('number',{
+var numComp = new D3NE.Component('number',{
     builder: function() {
         var out = new D3NE.Output('Number',numSocket); 
         var numControl = new D3NE.Control('<input type="number">',(element, control)=>{
@@ -40,9 +39,9 @@ var components = [
     },
     worker: function(node, inputs, outputs){
         outputs[0] = node.data.num;
-  }),
+  });
 
-  new D3NE.Component('add',{
+var addComp = new D3NE.Component('add',{
     template: '<div .... ',
     builder: function(){
       return ...;
@@ -50,8 +49,9 @@ var components = [
     worker: async function(node, inputs, outputs){
        await asyncTask();
    }
-  })
-];
+  });
+
+var components = [numComp,addComp];
 ```
 Initialize [context menu](https://github.com/Ni55aN/D3-Node-Editor/wiki/Context-menu) and [node editor](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor)
 ```js
@@ -61,8 +61,8 @@ var menu = new D3NE.ContextMenu({
                     'Action': function(){alert('Subitem selected');}
                 },
                 'Nodes':{
-                    'Number': components[0].builder, 
-                    'Add': components[1].builder
+                    'Number': numComp.builder, 
+                    'Add': addComp.builder
                 }
            });
 
