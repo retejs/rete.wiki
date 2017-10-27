@@ -1,12 +1,20 @@
 ## Installing
 
-You can take latest build at [D3NE.Surge.sh](https://d3ne.surge.sh) or latest version in [Releases](https://github.com/Ni55aN/D3-Node-Editor/releases). Add it and dependencies to your application.
+You can take latest build latest version in [Releases](https://github.com/Ni55aN/D3-Node-Editor/releases). Add it and dependencies to your application.
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/alight@0.14.0/alight.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/d3@4.10.2/build/d3.min.js"></script>
-<script src="https://d3ne.surge.sh/node-editor.min.js"></script>
-<link href="https://d3ne.surge.sh/node-editor.css"></link>
+<script src="https://cdn.jsdelivr.net/npm/d3-node-editor@latest/build/d3-node-editor.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/d3-node-editor@latest/build/d3-node-editor.css"></link>
+```
+Using the build system, you can install a library from npm and add external dependencies
+```bash
+npm install d3-node-editor
+```
+Import as follows
+```js
+import {D3NE} from "d3-node-editor";
 ```
 
 ## Getting started
