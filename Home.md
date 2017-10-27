@@ -1,6 +1,6 @@
 ## Installing
 
-You can take latest build latest version in [Releases](https://github.com/Ni55aN/D3-Node-Editor/releases). Add it and dependencies to your application.
+You can take latest build in [Releases](https://github.com/Ni55aN/D3-Node-Editor/releases). Add it and dependencies to your application.
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/alight@0.14.0/alight.min.js"></script>
