@@ -87,8 +87,14 @@ In the case of different identifiers in `data` and the `editor`, the method `fro
 
 ## View
 
-The [EditorView](https://github.com/Ni55aN/D3-Node-Editor/blob/master/src/editorview.js) class is responsible for displaying the editor view. You can call the following methods to change the behavior of the editor:
+The [EditorView](https://github.com/Ni55aN/D3-Node-Editor/blob/master/src/editorview.js) class is responsible for displaying the editor view. You can call the following methods to change the editor properties:
 ```js
 editor.view.zoomAt(nodes); // adjust the view to display all listed nodes on the screen
 editor.view.setScaleExtent(0.1,1); // change the minimum and maximum scale values
 editor.view.setTranslateExtent(-1000,-1000, 1000, 1000); /// change left, top, right and bottom borders. In this case, the work area will be equal to 2000x2000 px
+editor.view.connectionProducer = (x1,y1,x2,y2) => { // define a method for generating connection points and curve type, where parameters determine the position of output and input
+    return {
+        points:[[x1,y1],[x2,y2]],
+        curve: 'step' // linear, basis or step
+    };
+};
