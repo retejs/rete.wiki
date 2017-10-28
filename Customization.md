@@ -26,7 +26,22 @@ Using `al-repeat` directive, it is necessary to display all inputs, outputs and 
     </div>
 </div>
 ```
+### Connections
 
+Most often in the nodes editors there are connections built using basis curve and four points (one in the output socket, two in the middle, and one in the input socket). They form a curve as in the screenshot below.
+
+![basis connections](https://image.ibb.co/kt1k5m/2017_10_28_12_43_35.png)
+
+But if you need to specify a different kind of connection, you can override [`connectionProducer`](https://github.com/Ni55aN/D3-Node-Editor/blob/d2a7fcb873255871fa336cfd28df515364759a08/src/editorview.js#L98) method by returning points and curve type
+```js
+editor.view.connectionProducer = (x1,y1,x2,y2) => {
+    return {
+        points:[[x1,y1],[x2,y2]],
+        curve: 'step' // linear, step of basis(default)
+    };
+};
+```
+![step connections](https://image.ibb.co/cQZV5m/2017_10_28_12_37_46.png)
 ### Styling
 
 This is displayed in standard styles
