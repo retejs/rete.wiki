@@ -81,7 +81,7 @@ Use the [Engine](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine) to start 
 ```js
 var engine = new D3NE.Engine('demo@0.1.0', components);
 
-nodeEditor.eventListener.on('change', async function(){
+editor.eventListener.on('change', async function(){
     await engine.abort();            
     var status = await engine.process(editor.toJSON());            
 });
