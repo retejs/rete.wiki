@@ -63,6 +63,9 @@ var addComp = new D3NE.Component('add',{
 var components = [numComp,addComp];
 ```
 Initialize [context menu](https://github.com/Ni55aN/D3-Node-Editor/wiki/Context-menu) and [node editor](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor)
+```html
+<div id="d3ne" class="node-editor"></div>
+```
 ```js
 
 var menu = new D3NE.ContextMenu({
@@ -74,7 +77,7 @@ var menu = new D3NE.ContextMenu({
                     'Add': addComp.builder
                 }
            });
-
+var container = document.querySelector('#d3ne');
 var editor = new D3NE.NodeEditor('demo@0.1.0', container, components, menu);
 ```
 Use the [Engine](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine) to start processing the data (also [avaliable](https://github.com/Ni55aN/D3-Node-Engine) cross-platform Engine)
