@@ -47,7 +47,8 @@ var numComp = new D3NE.Component('number',{
     },
     worker: function(node, inputs, outputs){
         outputs[0] = node.data.num;
-  });
+  }
+});
 
 var addComp = new D3NE.Component('add',{
     template: '<div .... ',
@@ -57,7 +58,7 @@ var addComp = new D3NE.Component('add',{
     worker: async function(node, inputs, outputs){
        await asyncTask();
    }
-  });
+});
 
 var components = [numComp,addComp];
 ```
