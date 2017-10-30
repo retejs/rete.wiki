@@ -1,4 +1,4 @@
-This component allows you to process data in nodes and transfer them from an output to input. The engine is independent of other components of the editor. All it needs is an [identifier](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#identifier), [workers](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine/#node-workers) from components and [JSON data](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#exportimport-data).
+This component allows you to process [Flow-based](https://en.wikipedia.org/wiki/Flow-based_programming) data in nodes and transfer them from an output to input. For more complex visual programming stuctures you can use [tasks](https://github.com/Ni55aN/D3-Node-Editor/wiki/Tasks). The engine is independent of other components of the editor. All it needs is an [identifier](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#identifier), [workers](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine/#node-workers) from components and [JSON data](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#exportimport-data).
 
 ```js
 var engine = new D3NE.Engine('demo@0.1.0', components);
