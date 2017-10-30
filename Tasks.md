@@ -1,5 +1,7 @@
 The [Engine](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine) completely implements the necessary functionality for flow-based programming, namely: at the time of the call `process()` method passes through all nodes and execute their worker one time. What if you need to implement processing your data not once, but at some event, make a decision dynamically about which nodes you need to perform. For example, how it is done in a Blueprint in UE4.
 
+![example](https://image.ibb.co/mYQkO6/2017_10_30_223751.png)
+
 Inside the [worker](https://github.com/Ni55aN/D3NE-examples/blob/master/Event%26Condition/components.js#L30) you need to create Task instance
 ```js
 worker: function (node, inputs, outputs) {
