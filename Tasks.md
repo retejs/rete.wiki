@@ -2,6 +2,8 @@ The [Engine](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine) completely im
 
 ![example](https://image.ibb.co/mYQkO6/2017_10_30_223751.png)
 
+[Live example](https://codepen.io/Ni55aN/pen/MOYPEz)
+
 Inside the [worker](https://github.com/Ni55aN/D3NE-examples/blob/master/Event%26Condition/components.js#L30) you need to create Task instance
 ```js
 worker: function (node, inputs, outputs) {
@@ -23,4 +25,4 @@ task.closed = [1];
 ```
 Conditional operator - the most common example where this possibility is needed
 
-All code is placed in the [example](https://github.com/Ni55aN/D3NE-examples/blob/master/Event%26Condition/)
+All code is placed in the [example](https://github.com/Ni55aN/D3NE-examples/blob/master/Event%26Condition/). 
