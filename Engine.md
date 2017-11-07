@@ -1,4 +1,4 @@
-This component allows you to process [Flow-based](https://en.wikipedia.org/wiki/Flow-based_programming) data in nodes and transfer them from an output to input. For more complex visual programming stuctures you can use [tasks](https://github.com/Ni55aN/D3-Node-Editor/wiki/Tasks). The engine is independent of other components of the editor. All it needs is an [identifier](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#identifier), [workers](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine/#node-workers) from components and [JSON data](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#exportimport-data).
+This component allows you to process [Flow-based](https://en.wikipedia.org/wiki/Flow-based_programming) data in nodes and transfer them from an output to input. The engine is independent of other components of the editor. All it needs is an [identifier](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#identifier), [workers](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine/#node-workers) from components and [JSON data](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#exportimport-data).
 
 ```js
 var engine = new D3NE.Engine('demo@0.1.0', components);
@@ -14,13 +14,13 @@ Workers is a functions with some key. They receive the parameters `node`, `input
 
 ```js
 var components = [
-    new D3NE.Component('number',{
-        worker: function(node, inputs, outputs){
+    new D3NE.Component('Number',{
+        worker(node, inputs, outputs){
            outputs[0] = node.data.num;
         }
     }),
-    new D3NE.Component('add',{
-        worker: async function(node, inputs, outputs){
+    new D3NE.Component('Add',{
+        async worker(node, inputs, outputs){
             outputs[0] = inputs[0][0] + inputs[1][0];
             await asyncTask();
         }
@@ -42,12 +42,18 @@ editor.eventListener.on('change', () => {
 The user will be annoyed that the editor will hang. In fact, the process method is also asynchronous, so you can call it many times without waiting for the previous one to complete. To avoid this, use the abort method, which waits until the previous processing is canceled.
 
 ```js
-editor.eventListener.on('change', async function(){
+editor.eventListener.on('change', async () => {
     await engine.abort();
     await engine.process(editor.toJSON());   
 });
 ```
 Now this gives a guarantee that at one time only one processing will be performed, and the previous one will be canceled when the data is changed
+
+## Extras
+
+For more complex visual programming stuctures you can use:
+- [tasks](https://github.com/Ni55aN/D3-Node-Editor/wiki/Tasks)
+- [modules](https://github.com/Ni55aN/D3-Node-Editor/wiki/Modules)
 
 ## Cross-platform
 [D3-Node-Engine for C++](https://github.com/Ni55aN/D3-Node-Engine)
