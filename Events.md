@@ -14,15 +14,16 @@ The editor can trigger the following events:
 Events are added via the `eventListener` property
 
 ```js
-editor.eventListener.on('change', () => { 
+editor.eventListener.on('change', (_, persistent) => {
       // trigger after each of the first six events
+     // `persistent` is false when data is importing into the editor (it is not necessary to perform any actions with the view)
 });
 ```
 
 The first 8 events are called before making changes to the editor (in contrast to the event "change"). They can be prevented with `return false` statement. For example. you can prevent the addition of a node that already exists:
 
 ```js
-editor.eventListener.on('nodecreate', (node) => { 
+editor.eventListener.on('nodecreate', (node, persistent) => { 
    // trigger after each of the first six events
 
    /// check if there is already a node with that name
@@ -36,7 +37,7 @@ By default `return true` is not needed.
 You can handle multiple events. It may be necessary to perform the processing not with every change in the editor, but only with those that can influence the processing result (for example, there is no sense in executing the processing if the user has only changed the position of the node)
 
 ```js
-editor.eventListener.on('nodecreate connectioncreate noderemove connectionremove', () => { 
+editor.eventListener.on('nodecreate connectioncreate noderemove connectionremove', (_,persistent) => { 
    setTimeout(async () => { //
       await engine.abort();
       await engine.process();
