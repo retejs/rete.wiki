@@ -10,7 +10,7 @@ It can work independently and without knowing anything about NodeEditor.
 
 ## Node workers
 
-Workers is a functions with some key. They receive the parameters `node`, `inputs`, `outputs`, with which you decide what to do with the data in accordance with the key node identifier. Node data, inputs and outputs are corresponds to what you determined in the [builders](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#node-builders). Each such function must be in the corresponding component:
+Workers is a functions with some key. They receive the parameters `node`, `inputs`, `outputs`, with which you decide what to do with the data in accordance with the key node identifier. Node data, inputs and outputs are corresponds to definitions in the [builders](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#node-builders)
 
 ```js
 var components = [
@@ -48,6 +48,27 @@ editor.eventListener.on('change', async () => {
 });
 ```
 Now this gives a guarantee that at one time only one processing will be performed, and the previous one will be canceled when the data is changed
+
+
+Usually there is some main node from which the processing should start or all data go to it, then you can specify it:
+
+```js
+engine.process(data,node.id); 
+```
+
+If in any situation you need the data that you specify when processing
+
+```js
+engine.process(data,null, arg1, arg2); 
+```
+
+To each worker executed by this process will transfared this arguments
+
+```js
+worker(node, inputs, outputs, arg1, arg2){
+     outputs[0] = node.data.num;
+}
+```
 
 ## Extras
 
