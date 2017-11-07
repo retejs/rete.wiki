@@ -35,7 +35,7 @@ Define them styles
 Create some [components](https://github.com/Ni55aN/D3-Node-Editor/wiki/Components)
 ```js
 var numComp = new D3NE.Component('Number',{
-    builder: function(node) {
+    builder(node) {
         var out = new D3NE.Output('Number',numSocket); 
         var numControl = new D3NE.Control('<input type="number">',(element, control)=>{
             control.putData('num', 1);
@@ -45,18 +45,18 @@ var numComp = new D3NE.Component('Number',{
                   .addControl(numControl)
                   .addOutput(out);
     },
-    worker: function(node, inputs, outputs){
+    worker(node, inputs, outputs){
         outputs[0] = node.data.num;
   }
 });
 
 var addComp = new D3NE.Component('Add',{
     template: '<div .... ',
-    builder: function(node){
+    builder(node){
       //...
       return node;
     },
-    worker: async function(node, inputs, outputs){
+    async worker(node, inputs, outputs){
        await asyncTask();
    }
 });
@@ -85,7 +85,7 @@ Use the [Engine](https://github.com/Ni55aN/D3-Node-Editor/wiki/Engine) to start 
 ```js
 var engine = new D3NE.Engine('demo@0.1.0', components);
 
-editor.eventListener.on('change', async function(){
+editor.eventListener.on('change', async () => {
     await engine.abort();            
     var status = await engine.process(editor.toJSON());            
 });
