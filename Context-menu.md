@@ -8,14 +8,14 @@ There is a search bar in the menu, which can also be hidden. Using it, you can f
 
 var items = {
     'Values':{
-        'Number': numberComponent.builder, 
+        'Number': numberComponent, 
         'Action': function(){alert('Subitem selected');}
     },
-    'Add': addComponent.builder, 
+    'Add': addComponent, 
 };
 
 var menu = new D3NE.ContextMenu(items, searchBarIsVisible);
 ```
 
-The object with functions is passed to the class, where key is a name of item and must have object with subitems or function. Functions can return [Node instance](https://github.com/Ni55aN/D3-Node-Editor/wiki/Nodes) or just do something else (`numberComponent.builder` and `addComponent.builder` are the [node builders](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#node-builders)). In the first case, the node will be placed next to the cursor.
+The object with functions/components is passed to the ContextMenu, where key is a name of item and must have object with subitems, function or component. Functions can perform any of your actions. Clicking on the item/subitem with the Component will create [Node instance](https://github.com/Ni55aN/D3-Node-Editor/wiki/Nodes), which will be placed next to the cursor.
 
