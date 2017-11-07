@@ -29,24 +29,22 @@ Identifier consists of the app name and version. The version is needed to contro
 
 These functions must return an [Node instance](https://github.com/Ni55aN/D3-Node-Editor/wiki/Nodes) and are necessary for the editor [to restore](https://github.com/Ni55aN/D3-Node-Editor/wiki/Editor#exportimport-data) all nodes from the JSON data, since the JSON data should store only static information and not the logic of the nodes. Each of the builders must be in the corresponding component:
 
-
 ```js
 var components = [
-    new D3NE.Component('number',{
-        builder: function(){
-            // ...
-            return new D3NE.Node('Number');
+    new D3NE.Component('Number',{
+        builder(node){
+            // modify node
+            return node;
         }
     }),
-    new D3NE.Component('add',{
-        builder: function(){
+    new D3NE.Component('Add',{
+        builder(node){
             // ...
-            return new D3NE.Node('Add')
+            return node
         }
     })
 ];
 ```
-The Component's name must match node's name in lowercase
 
 ## Export/import data
 
