@@ -34,26 +34,27 @@ Define them styles
 
 Create some [components](https://github.com/Ni55aN/D3-Node-Editor/wiki/Components)
 ```js
-var numComp = new D3NE.Component('number',{
-    builder: function() {
+var numComp = new D3NE.Component('Number',{
+    builder: function(node) {
         var out = new D3NE.Output('Number',numSocket); 
         var numControl = new D3NE.Control('<input type="number">',(element, control)=>{
             control.putData('num', 1);
          });
 
-        return new D3NE.Node('Number')
-                    .addControl(numControl)
-                    .addOutput(out);
+        return node
+                  .addControl(numControl)
+                  .addOutput(out);
     },
     worker: function(node, inputs, outputs){
         outputs[0] = node.data.num;
   }
 });
 
-var addComp = new D3NE.Component('add',{
+var addComp = new D3NE.Component('Add',{
     template: '<div .... ',
-    builder: function(){
-      return ...;
+    builder: function(node){
+      //...
+      return node;
     },
     worker: async function(node, inputs, outputs){
        await asyncTask();
@@ -73,8 +74,8 @@ var menu = new D3NE.ContextMenu({
                     'Action': function(){alert('Subitem selected');}
                 },
                 'Nodes':{
-                    'Number': numComp.builder, 
-                    'Add': addComp.builder
+                    'Number': numComp, 
+                    'Add': addComp
                 }
            });
 var container = document.querySelector('#d3ne');
