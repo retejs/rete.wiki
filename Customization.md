@@ -52,4 +52,13 @@ If you prefer a different look, then you can override class properties or comple
 
  [![ue4](https://user-images.githubusercontent.com/8259641/29428653-a20caf4e-8396-11e7-8c2b-4f247a2d7738.png)](https://user-images.githubusercontent.com/8259641/29428653-a20caf4e-8396-11e7-8c2b-4f247a2d7738.png)
 
-As you can see, the styles have been changed not only for nodes, but for connections and background
+As you can see, the styles have been changed not only for nodes, but for connections and background.
+
+There is another way through which you can assign styles to a specific node/connection/group. Each of them has a property style in which you can change the [Style Object Properties](https://www.w3schools.com/jsref/dom_obj_style.asp).
+```js
+node.style.boxShadow = "2px 2px 20px red";
+group.style.BackgroundColor = "black";
+connection.style.stroke = 8; // only properties for <path> 
+
+editor.view.update();
+```
