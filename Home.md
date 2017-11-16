@@ -14,7 +14,7 @@ npm install d3-node-editor
 ```
 Import as follows
 ```js
-import {D3NE} from "d3-node-editor";
+import * as D3NE from "d3-node-editor";
 ```
 
 ## Getting started
