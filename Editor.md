@@ -78,7 +78,7 @@ Tht data have about the following structure:
 With the same success you can restore the contents of the editor using this data (provided that the versions of your data and the editor are the same)
 
 ```js
-editor.fromJSON(data);
+await editor.fromJSON(data);
 ```
 
 In the case of different identifiers in `data` and the `editor`, the method `fromJSON` throws an exception. You must catch it and notify the user or try to fit the data to a new version of your editor
