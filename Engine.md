@@ -73,8 +73,9 @@ worker(node, inputs, outputs, arg1, arg2){
 ## Extras
 
 For more complex visual programming stuctures you can use:
-- [tasks](https://github.com/Ni55aN/D3-Node-Editor/wiki/Tasks)
-- [modules](https://github.com/Ni55aN/D3-Node-Editor/wiki/Modules)
+- [tasks](https://github.com/Ni55aN/d3-node-editor/wiki/Tasks/#tasks)
+- [modules](https://github.com/Ni55aN/d3-node-editor/wiki/Tasks/#modules)
+- [difference](https://github.com/Ni55aN/d3-node-editor/wiki/Tasks/#difference)
 
 ## Cross-platform
 [D3-Node-Engine for C++](https://github.com/Ni55aN/D3-Node-Engine)
