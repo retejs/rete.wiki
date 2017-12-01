@@ -54,6 +54,25 @@ If you prefer a different look, then you can override class properties or comple
 
 As you can see, the styles have been changed not only for nodes, but for connections and background.
 
+```css
+.socket.name{
+    background: #96b38a
+}
+
+.node.title{
+    background: #96b38a
+}
+
+.connection.input-name{
+   stroke: red !important
+}
+
+.connection.output-name{
+   stroke: red !important
+}
+```
+where `name` is a name of socket, name of node, name of input socket and output socket respectively
+
 There is another way through which you can assign styles to a specific node/connection/group. Each of them has a property style in which you can change the [Style Object Properties](https://www.w3schools.com/jsref/dom_obj_style.asp).
 ```js
 node.style.boxShadow = "2px 2px 20px red";
