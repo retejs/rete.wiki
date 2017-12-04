@@ -15,7 +15,8 @@ Let's create node:
 ```js 
 var in1 = new D3NE.Input('Number',numSocket); 
 var in2 = new D3NE.Input('Number',numSocket, true); //can have multiple connections
-var out = new D3NE.Output('Number',numSocket);
+var out = new D3NE.Output('Number',numSocket); // the third parameter must be false to deny multiple connections
+
 var numControl = new D3NE.Control('<input type="number">',(element, control)=>{
    control.setValue = (val) => {
       el.value = val;
