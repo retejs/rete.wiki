@@ -59,7 +59,7 @@ As you can see, the styles have been changed not only for nodes, but for connect
     background: #96b38a
 }
 
-.node.title-of-nodde{
+.node.title-of-node{
     background: #96b38a
 }
 
