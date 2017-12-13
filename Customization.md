@@ -37,7 +37,7 @@ But if you need to specify a different kind of connection, you can override [`co
 editor.view.connectionProducer = (x1,y1,x2,y2) => {
     return {
         points:[[x1,y1],[x2,y2]],
-        curve: 'step' // linear, step of basis(default)
+        curve: 'step' // linear, step or basis(default)
     };
 };
 ```
