@@ -48,7 +48,7 @@ This is displayed in standard styles
 
 [![default](https://user-images.githubusercontent.com/8259641/31309345-974fc73e-ab8d-11e7-829e-45140a238801.png)](https://user-images.githubusercontent.com/8259641/31309345-974fc73e-ab8d-11e7-829e-45140a238801.png) 
 
-If you prefer a different look, then you can override class properties or completely replace the file with the styles on your own.The following screenshot shows the appearance of the nodes to the [UE4 Style example](https://codepen.io/Ni55aN/pen/xPKegM)
+If you prefer a different appearance, then you can override class properties or completely replace the file with the styles on your own.The following screenshot shows the appearance of the nodes to the [UE4 Style example](https://codepen.io/Ni55aN/pen/xPKegM)
 
  [![ue4](https://user-images.githubusercontent.com/8259641/29428653-a20caf4e-8396-11e7-8c2b-4f247a2d7738.png)](https://user-images.githubusercontent.com/8259641/29428653-a20caf4e-8396-11e7-8c2b-4f247a2d7738.png)
 
