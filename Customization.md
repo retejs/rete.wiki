@@ -71,6 +71,15 @@ As you can see, the styles have been changed not only for nodes, but for connect
    stroke: red !important
 }
 ```
+where `id-of-socket` is cebab case of socket id
+```js
+new D3NE.Socket("ID of socket",...
+```
+and `title-of-node`:
+```js
+new D3NE.Component("Title of node", ...
+```
+
 There is another way through which you can assign styles to a specific node/connection/group. Each of them has a property style in which you can change the [Style Object Properties](https://www.w3schools.com/jsref/dom_obj_style.asp).
 ```js
 node.style.boxShadow = "2px 2px 20px red";
