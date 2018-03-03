@@ -21,7 +21,7 @@ Also, the library contains a declaration file for the TypeScript, and you can re
 /// <reference path="../../../node_modules/d3-node-editor/src/index.d.ts"/>
 ```
 
-For more details, see [the example](https://github.com/Ni55aN/D3NE-examples/tree/master/Angular4) on Angular 4
+For more details, see [the example](https://github.com/Ni55aN/D3NE-examples/tree/master/Angular4) on Angular
 
 ## Getting started
 
