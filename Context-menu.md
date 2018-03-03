@@ -17,7 +17,7 @@ var items = {
 var menu = new D3NE.ContextMenu(items, searchBarIsVisible);
 var nodeEditor = new D3NE.NodeEditor('demo@0.1.0', container, components, menu);
 ```
-If you do not want to have a shortcut menu in the editor, then you can simply not create it and do not transfer it when creating an Editor instance
+If you do not want to have a context menu in your editor, you can simply not create it and do not pass it to Editor instance
 ```js
 var nodeEditor = new D3NE.NodeEditor('demo@0.1.0', container, components);
 ```
