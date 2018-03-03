@@ -15,7 +15,15 @@ var items = {
 };
 
 var menu = new D3NE.ContextMenu(items, searchBarIsVisible);
+var nodeEditor = new D3NE.NodeEditor('demo@0.1.0', container, components, menu);
 ```
-
+If you do not want to have a shortcut menu in the editor, then you can simply not create it and do not transfer it when creating an Editor instance
+```js
+var nodeEditor = new D3NE.NodeEditor('demo@0.1.0', container, components);
+```
+Or you can temporarily disable it
+```js
+menu.disabled = true;
+```
 The object with functions/components is passed to the ContextMenu, where key is a name of item and must have object with subitems, function or component. Functions can perform any of your actions. Clicking on the item/subitem with the Component will create [Node instance](https://github.com/Ni55aN/D3-Node-Editor/wiki/Nodes), which will be placed next to the cursor.
 
