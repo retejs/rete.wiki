@@ -70,6 +70,15 @@ worker(node, inputs, outputs, arg1, arg2){
 }
 ```
 
+If an error occurs during processing (detected recursion, wrong startId, invalid data), you can get its message and data (if any)
+```js
+engine.onError = (msg, obj) => {
+
+};
+
+engine.process(data);// will return 'error' in case of error
+```
+
 ## Extras
 
 For more complex visual programming stuctures you can use:
