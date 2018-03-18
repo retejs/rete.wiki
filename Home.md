@@ -98,6 +98,14 @@ editor.eventListener.on('change', async () => {
 ```
 Full code and example you can take on the [Codepen](https://codepen.io/Ni55aN/pen/jBEKBQ)
 
+## Architecture
+
+![](https://i.imgur.com/MKPpJU9.png)
+
+&nbsp;
+
+![](https://i.imgur.com/P8E61o6.png)
+
 ## Dependencies
 - [Angular light](https://github.com/lega911/angular-light)
 - [D3.js](https://github.com/d3/d3)
