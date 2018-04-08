@@ -8,7 +8,7 @@ You can take latest build in [Releases](https://github.com/Ni55aN/D3-Node-Editor
 <script src="https://cdn.jsdelivr.net/npm/d3-node-editor@0.6.6/build/d3-node-editor.js"></script>
 <link href="https://cdn.jsdelivr.net/npm/d3-node-editor@0.6.6/build/d3-node-editor.css" rel="stylesheet"></link>
 ```
-Using the build system, you can install a library from npm and add external dependencies globally
+Using the build system, you can install a library from npm
 ```bash
 npm install d3-node-editor
 ```
@@ -16,12 +16,6 @@ Import as follows
 ```js
 import * as D3NE from "d3-node-editor";
 ```
-Also, the library contains a declaration file for the TypeScript, and you can reference to it
-```js
-/// <reference path="../../../node_modules/d3-node-editor/src/index.d.ts"/>
-```
-
-For more details, see [the example](https://github.com/Ni55aN/D3NE-examples/tree/master/Angular4) on Angular
 
 ## Getting started
 
